@@ -1,0 +1,14 @@
+scripts/google-recout-to-subs.pl
+  h_784b0d2c4c6fbe 1-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "23859b0f3ec5d6d83b5bf86e2a707b53f9f2a3d8",
+  "prompts": {},
+  "humans": {
+    "h_784b0d2c4c6fbe": {
+      "author": "Jan Oldřich Krůza <jan@sixtease.net>"
+    }
+  }
+}
