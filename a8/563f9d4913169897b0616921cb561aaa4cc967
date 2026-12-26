@@ -1,0 +1,14 @@
+bookmark.txt
+  h_784b0d2c4c6fbe 1,4605,4607
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a8563f9d4913169897b0616921cb561aaa4cc967",
+  "prompts": {},
+  "humans": {
+    "h_784b0d2c4c6fbe": {
+      "author": "Jan Oldřich Krůza <jan@sixtease.net>"
+    }
+  }
+}
